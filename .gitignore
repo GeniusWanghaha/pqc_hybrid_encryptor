@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Build outputs
+build/
+dist/
+*.spec
+build_outputs/build/
+build_outputs/dist/
+
+# Runtime outputs
+results/*.log
+results/*_private.json
+results/*_public.json
+results/*.enc
+results/*.dec
+results/*.dec.*
+results/self_check/
+keys/
+
+# Local generated PDF previews
+output/pdf/assets/
+output/pdf/rendered/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+

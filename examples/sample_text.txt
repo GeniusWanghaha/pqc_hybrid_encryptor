@@ -1,0 +1,3 @@
+﻿Post-quantum hybrid file encryption sample text.
+This file is used for correctness, CLI smoke, and demonstration.
+ML-KEM + X25519 + AES-GCM course design.

@@ -1,0 +1,11 @@
+cryptography>=49.0.0
+PySide6>=6.11.0
+pytest>=9.0.0
+pandas>=3.0.0
+matplotlib>=3.10.0
+pyinstaller>=6.0.0
+liboqs-python>=0.15.0
+pqcrypto>=0.4.0
+kyber-py>=1.2.0
+cmake>=4.0.0
+ninja>=1.11.0

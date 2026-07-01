@@ -1,0 +1,111 @@
+QMainWindow {
+  background: #F6F7F9;
+}
+
+QWidget {
+  font-family: "Noto Sans SC", "Microsoft YaHei", "SimHei", "Segoe UI", Arial, sans-serif;
+  font-size: 13px;
+  color: #1F2933;
+}
+
+QListWidget {
+  background: #1F2933;
+  color: #E4E7EB;
+  border: none;
+  padding: 10px 8px;
+  outline: none;
+}
+
+QListWidget::item {
+  min-height: 38px;
+  padding: 8px 12px;
+  border-radius: 6px;
+}
+
+QListWidget::item:selected {
+  background: #2E86AB;
+  color: white;
+}
+
+QListWidget::item:hover {
+  background: #334E68;
+}
+
+QLabel#PageTitle {
+  font-size: 22px;
+  font-weight: 700;
+  color: #102A43;
+}
+
+QLabel#Muted {
+  color: #52606D;
+}
+
+QGroupBox {
+  border: 1px solid #D9E2EC;
+  border-radius: 8px;
+  margin-top: 12px;
+  padding: 16px 12px 12px 12px;
+  background: #FFFFFF;
+}
+
+QGroupBox::title {
+  subcontrol-origin: margin;
+  left: 12px;
+  padding: 0 6px;
+  color: #243B53;
+  font-weight: 600;
+}
+
+QPushButton {
+  background: #2E86AB;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  min-height: 32px;
+  padding: 6px 12px;
+  font-weight: 600;
+}
+
+QPushButton:hover {
+  background: #1F6F91;
+}
+
+QPushButton:pressed {
+  background: #195D7A;
+}
+
+QPushButton:disabled {
+  background: #BCCCDC;
+  color: #F0F4F8;
+}
+
+QLineEdit, QComboBox, QTextEdit, QPlainTextEdit {
+  background: #FFFFFF;
+  border: 1px solid #CBD5E1;
+  border-radius: 6px;
+  padding: 6px;
+  selection-background-color: #2E86AB;
+}
+
+QLineEdit:focus, QComboBox:focus, QTextEdit:focus, QPlainTextEdit:focus {
+  border: 1px solid #2E86AB;
+}
+
+QProgressBar {
+  border: 1px solid #CBD5E1;
+  border-radius: 6px;
+  text-align: center;
+  min-height: 18px;
+  background: #E5EAF0;
+}
+
+QProgressBar::chunk {
+  border-radius: 5px;
+  background: #5B8E7D;
+}
+
+QStatusBar {
+  background: #FFFFFF;
+  border-top: 1px solid #D9E2EC;
+}

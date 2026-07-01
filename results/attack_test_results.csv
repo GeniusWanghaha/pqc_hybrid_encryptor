@@ -1,0 +1,5 @@
+test_name,passed,detail
+ciphertext_tamper_detection,True,AuthenticationFailedError
+wrong_private_key_detection,True,AuthenticationFailedError
+wrong_password_detection,True,PrivateKeyPasswordError
+same_file_randomness,True,Ciphertexts differ and both decrypt correctly.
